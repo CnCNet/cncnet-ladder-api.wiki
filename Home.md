@@ -1,0 +1,1 @@
+# CnCNet Ladder API wiki
